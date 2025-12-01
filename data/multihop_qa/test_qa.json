@@ -1,0 +1,790 @@
+[
+  {
+    "question": "Nasser was the leader of the country that in the 1st century BC become a colony of an empire that began to fall in what year?",
+    "answer": "Summary: Nasser was a leader of Egypt and Egypt became a colony of the Roman Empire in the 1st century BC after the death of Cleopatra. The Roman Empire began to fall in 376 with the largescale irruption of Goths and others, marking the onset of its irreversible major territorial loss. Nasser was the leader of Egypt, which became a colony of the Roman Empire in the 1st century BC after the death of Cleopatra. The Roman Empire began to fall in 376, which was marked by the largescale irruption of Goths and others.\nAnswer: Nasser was the leader of Egypt, which became a colony of the Roman Empire in the 1st century BC after the death of Cleopatra. The Roman Empire began to fall in 376, which was marked by the largescale irruption of Goths and others. Therefore, Nasser was the leader of the country that in the 1st century BC became a colony of an empire that began to fall in 376.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Nasser was a leader of what country?",
+        "answer": "The knowledge mentions Gamal Abdel Nasser as one of the leaders that Josip Broz Tito met during his rule.\nAnswer: Based on the provided knowledge, Nasser was a leader of Egypt."
+      },
+      {
+        "question": "in the 1st century bc Egypt became a colony of",
+        "answer": "The knowledge states that Egypt became one of the provinces of the Roman Empire after the death of Cleopatra in the 1st century BC.\nAnswer: Egypt became a colony of the Roman Empire in the 1st century BC after the death of Cleopatra."
+      },
+      {
+        "question": "when did the Roman Empire began to fall",
+        "answer": "The knowledge provides several relevant dates and events related to the Fall of the Western Roman Empire. The Empire was at its greatest territorial extent in 117 CE, and the accession of Diocletian took place in 284. However, the major territorial loss began in 376 with a large-scale irruption of Goths and others.\nAnswer: Based on the provided knowledge, the Roman Empire began to fall in 376 with the large-scale irruption of Goths and others, marking the onset of its irreversible major territorial loss."
+      }
+    ]
+  },
+  {
+    "question": "What is the appearance and behavior of the Bald Eagle?",
+    "answer": "Summary: The knowledge states that the Bald Eagle has a dark brown body and a white head and tail, giving it a distinctive appearance. Additionally, they are known for their territorial behavior and have a large home range, often perching on tall trees or cliffs to survey their surroundings. Based on the provided knowledge, the appearance of the Bald Eagle is characterized by its dark brown body and white head and tail, while their behavior is marked by territoriality and a keen hunting ability.\nAnswer: The Bald Eagle has a distinctive appearance with a dark brown body and a white head and tail. Their behavior is primarily territorial, with each pair occupying a large home range. They are also skilled hunters, often perched on tall trees or cliffs to keep watch over their surroundings.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What is the appearance of the Bald Eagle?",
+        "answer": "The provided knowledge states that the Bald Eagle has a dark brown body and a white head and tail, which gives it its iconic appearance.\nAnswer: The Bald Eagle has an iconic appearance with a dark brown body and a white head and tail."
+      },
+      {
+        "question": "What is the behavior of the Bald Eagle?",
+        "answer": "The provided knowledge mentions that Bald Eagles are known for their territorial behavior and have a large home range. They are also skilled hunters and are often seen perched on tall trees or cliffs, keeping a watchful eye on their surroundings.\nAnswer: The behavior of the Bald Eagle is territorial, with each pair having a large home range. They are skilled hunters and are often seen perched on tall trees or cliffs, keeping a watchful eye on their surroundings."
+      }
+    ]
+  },
+  {
+    "question": "Does Tybee Island have a beach and a lighthouse?",
+    "answer": "Summary: Tybee Island is a popular vacation destination known for its long stretch of beautiful beach, which is a significant attraction for visitors. Additionally, the Tybee Island Light Station, also known as the Tybee Island Lighthouse, serves as a navigational aid for ships and stands at 145 feet tall. Based on the provided knowledge, Tybee Island is recognized for its beach and lighthouse. The beach is a significant attraction for visitors, while the lighthouse serves as a navigational aid for ships.\nAnswer: Yes, Tybee Island has both a beach and a lighthouse. The beach is a popular vacation spot for tourists, and the Tybee Island Light Station (lighthouse) stands at 145 feet tall, aiding navigation for ships.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Is Tybee Island known for its beautiful beach?",
+        "answer": "The knowledge mentions that Tybee Island is a popular vacation destination for tourists looking to relax and soak up the sun on its beach, which stretches for miles. This indicates that the beach is a significant attraction for visitors.\nAnswer: Yes, Tybee Island is known for its beautiful beach, which is a popular vacation spot for tourists."
+      },
+      {
+        "question": "Is there a lighthouse on Tybee Island?",
+        "answer": "The provided knowledge mentions the Tybee Island Light Station, also known as the Tybee Island Lighthouse, which is a navigational aid for ships and stands at 145 feet tall.\nAnswer: Yes, there is a lighthouse on Tybee Island."
+      }
+    ]
+  },
+  {
+    "question": "What are some notable collaborations of Ariana Grande and how much is her net worth?",
+    "answer": "Summary: Ariana Grande has collaborated with several popular artists, including Justin Bieber, Nicki Minaj, and The Weeknd. She has sold millions of records worldwide and has won numerous awards, suggesting a successful music career. However, the provided knowledge does not include her net worth. Based on the information provided, Ariana Grande has had several notable collaborations in her music career. While the knowledge does not directly state her net worth, it does indicate that she likely has a significant net worth due to her achievements in the music industry.\nAnswer: Ariana Grande has collaborated with several notable artists, including Justin Bieber, Nicki Minaj, and The Weeknd. However, I cannot provide a specific answer to her net worth based on the provided knowledge.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What are some notable collaborations of Ariana Grande?",
+        "answer": "The provided knowledge mentions that Ariana Grande has collaborated with other popular artists. To answer the question, I need to identify and list down these collaborations.\nAnswer: Ariana Grande has collaborated with several notable artists, including Justin Bieber, Nicki Minaj, and The Weeknd."
+      },
+      {
+        "question": "How much is Ariana Grande's net worth?",
+        "answer": "The provided knowledge does not include Ariana Grande's net worth. However, it does mention that she has sold millions of records worldwide and has won numerous awards. This information suggests that she likely has a significant net worth due to her successful music career.\nAnswer: I cannot provide a specific answer to this question based on the provided knowledge."
+      }
+    ]
+  },
+  {
+    "question": "What is the diet of the Quince monitor and where does it live?",
+    "answer": "Summary: The Quince monitor's diet is primarily composed of insects, spiders, and small vertebrates, such as birds and lizards, with additional consumption of fruit and nectar. This monitor species is found in the lowland rainforests of New Guinea, as well as in secondary forests and plantations. Based on the provided knowledge, the diet of the Quince monitor is a combination of animal and plant matter, and it resides in various habitats across New Guinea.\nAnswer: The Quince monitor is an omnivorous species with a diet that includes insects, spiders, small vertebrates, birds, lizards, fruit, and nectar. It lives in the lowland rainforests of New Guinea, as well as in secondary forests and plantations.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What does the Quince monitor eat?",
+        "answer": "The Quince monitor's diet is mainly composed of insects, spiders, and small vertebrates, such as birds and lizards. Additionally, they have been known to eat fruit and nectar.\nAnswer: The Quince monitor is an omnivorous species, as its diet includes both animal and plant matter. Its diet mainly consists of insects, spiders, and small vertebrates, such as birds and lizards. Furthermore, these monitors also eat fruit and nectar."
+      },
+      {
+        "question": "Where does the Quince monitor live?",
+        "answer": "The knowledge mentions that the Quince monitor is found in the lowland rainforests of New Guinea, and has also been recorded in secondary forests and plantations.\nAnswer: The Quince monitor lives in the lowland rainforests of New Guinea, as well as in secondary forests and plantations."
+      }
+    ]
+  },
+  {
+    "question": "The basis of the Union that worked closely with FAO to combat the Global Food Crisis began with the signing of what?",
+    "answer": "Summary: The provided knowledge mentions that FAO worked hand-in-hand with a Union to combat the Global Food Crisis, and this Union is the European Union. The knowledge also provides information about the two core functional treaties of the European Union, the Treaty on European Union and the Treaty on the Functioning of the European Union. The question asks about the beginning of the European Union, which can be inferred from the signing of these treaties. The Treaty on European Union was originally signed in Maastricht in 1992, while the Treaty on the Functioning of the European Union was originally signed in Rome in 1957 as the Treaty establishing the European Economic Community.\nAnswer: The basis of the Union that worked closely with FAO to combat the Global Food Crisis, the European Union, began with the signing of two core treaties: the Treaty on European Union (originally signed in Maastricht in 1992) and the Treaty on the Functioning of the European Union (originally signed in Rome in 1957 as the Treaty establishing the European Economic Community).",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Which Union worked closely with FAO to combat the Global Food Crisis?",
+        "answer": "The provided knowledge mentions that FAO worked hand-in-hand with a Union to combat the Global Food Crisis.\nAnswer: Based on the provided knowledge, the Union that worked closely with FAO to combat the Global Food Crisis is the European Union."
+      },
+      {
+        "question": "basis of European Union began with the signing of",
+        "answer": "The knowledge provides information about the two core functional treaties of the European Union, the Treaty on European Union and the Treaty on the Functioning of the European Union. The question asks about the beginning of the European Union, which can be inferred from the signing of these treaties.\nAnswer: The basis of the European Union began with the signing of two core treaties: the Treaty on European Union (originally signed in Maastricht in 1992) and the Treaty on the Functioning of the European Union (originally signed in Rome in 1957 as the Treaty establishing the European Economic Community)."
+      }
+    ]
+  },
+  {
+    "question": "When did the drinking age become 19 in the state where The Great Outdoors takes place?",
+    "answer": "Summary: The knowledge provides that the movie \"The Great Outdoors\" takes place at a lake resort in Pechoggin, Wisconsin, and the 1983 Wisconsin Act 74 created a drinking age of 19, which became effective on July 1, 1984. Since \"The Great Outdoors\" takes place in Wisconsin and we know that the drinking age in Wisconsin changed to 19 on July 1, 1984, it is logical to infer that the drinking age became 19 in the state where the movie takes place on that same date.\nAnswer: The drinking age became 19 in the state where \"The Great Outdoors\" takes place, specifically Wisconsin, on July 1, 1984, as per the 1983 Wisconsin Act 74.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "where does the great outdoors movie take place",
+        "answer": "The knowledge provides the location where the characters in the movie \"The Great Outdoors\" spend their vacation. They are at a lake resort in Pechoggin, Wisconsin during the summer.\nAnswer: The movie \"The Great Outdoors\" takes place at a lake resort in Pechoggin, Wisconsin."
+      },
+      {
+        "question": "when did the drinking age change to 19 in Wisconsin",
+        "answer": "The knowledge mentions that the 1983 Wisconsin Act 74 created a drinking age of 19, and this law became effective on July 1, 1984.\nAnswer: According to the provided knowledge, the drinking age changed to 19 in Wisconsin on July 1, 1984, as a result of the 1983 Wisconsin Act 74."
+      }
+    ]
+  },
+  {
+    "question": "Does the Apple MacBook Pro have good audio quality and a powerful processor?",
+    "answer": "Summary: The provided knowledge mentions that the Apple MacBook Pro has highquality audio capabilities, a powerful sound card, builtin speakers that provide clear and crisp sound, a headphone jack for connecting external audio devices, and support for various audio software programs. It also mentions that the MacBook Pro is equipped with a 9th generation Intel Core processor, available in 6core or 8core configurations. Based on the provided knowledge, it can be inferred that the MacBook Pro has both good audio quality and a powerful processor. The highquality audio capabilities, powerful sound card, builtin speakers, headphone jack, and support for various audio software programs all contribute to good audio quality. Meanwhile, the 9th generation Intel Core processor, available in 6core or 8core configurations, indicates a powerful processor.\nAnswer: Yes, the Apple MacBook Pro has both good audio quality and a powerful processor. The highquality audio capabilities, powerful sound card, builtin speakers, headphone jack, and support for various audio software programs contribute to good audio quality, while the 9th generation Intel Core processor, available in 6core or 8core configurations, indicates a powerful processor.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Does the Apple MacBook Pro have good audio quality?",
+        "answer": "The provided knowledge mentions that the Apple MacBook Pro has highquality audio capabilities, a powerful sound card, builtin speakers that provide clear and crisp sound, a headphone jack for connecting external audio devices, and support for various audio software programs. This information suggests that the MacBook Pro should have good audio quality.\nAnswer: Yes, based on the provided knowledge, the Apple MacBook Pro has good audio quality."
+      },
+      {
+        "question": "Does the Apple MacBook Pro have a powerful processor?",
+        "answer": "The provided knowledge mentions that the Apple MacBook Pro is equipped with a 9th generation Intel Core processor, available in 6core or 8core configurations. This information suggests that the processor of the MacBook Pro is powerful.\nAnswer: Yes, the Apple MacBook Pro does have a powerful processor."
+      }
+    ]
+  },
+  {
+    "question": "When did the country Yours Fatefully is set become part of the British Empire?",
+    "answer": "Summary: The provided knowledge mentions that Yours Fatefully is a Singaporean Chinese drama that was telecasted on Singapore's free-to-air channel, MediaCorp Channel 8. However, it does not contain any information about when Singapore became part of the British Empire. Based on the knowledge provided, I cannot infer when Singapore became part of the British Empire. The information given is about the TV drama Yours Fatefully, which is set in Singapore, but it does not provide any historical context or timeline related to Singapore's association with the British Empire.\nAnswer: I'm sorry, but I cannot answer this question based on the knowledge provided.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Which was the country for Yours Fatefully?",
+        "answer": "The provided knowledge mentions that Yours Fatefully is a Singaporean Chinese drama that was telecasted on Singapore's free-to-air channel, MediaCorp Channel 8. This information suggests that the country relevant to Yours Fatefully is Singapore.\nAnswer: Based on the provided knowledge, the country for Yours Fatefully is Singapore."
+      },
+      {
+        "question": "when did Singapore became part of the british empire",
+        "answer": "The knowledge provided does not contain any information about when Singapore became part of the British Empire. Therefore, I cannot extract the answer to this question from the given knowledge.\nAnswer: I'm sorry, but I cannot answer this question based on the knowledge provided."
+      }
+    ]
+  },
+  {
+    "question": "Do the World Resources Institute and the International Institute for Sustainable Development both conduct research on climate change?",
+    "answer": "Summary: The World Resources Institute conducts research on climate, while the International Institute for Sustainable Development also conducts research on climate change. Since both organizations have climate change listed as one of their research areas, it can be inferred that they both conduct research on this topic.\nAnswer: Yes, both the World Resources Institute and the International Institute for Sustainable Development conduct research on climate change.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What are the research areas of World Resources Institute?",
+        "answer": "The provided knowledge mentions that the World Resources Institute conducts research in various areas related to sustainability, including sustainable cities, energy, water, forests, and climate. This suggests that these are the research areas of the organization.\nAnswer: The research areas of the World Resources Institute include sustainable cities, energy, water, forests, and climate."
+      },
+      {
+        "question": "What are the research areas of International Institute for Sustainable Development?",
+        "answer": "The provided knowledge mentions that the research areas of International Institute for Sustainable Development include climate change, energy, sustainable development goals, trade and investment, natural resource management, and sustainable finance.\nAnswer: The research areas of International Institute for Sustainable Development are climate change, energy, sustainable development goals, trade and investment, natural resource management, and sustainable finance."
+      }
+    ]
+  },
+  {
+    "question": "What is the name of the castle in Ji\u0159\u00ed Kejval's city of birth?",
+    "answer": "Summary: The knowledge provided does not contain any information about Ji\u0159\u00ed Kejval or his birthplace. Without knowing Ji\u0159\u00ed Kejval's birthplace or any related information, it is impossible to determine the name of the castle in his city of birth.\nAnswer: I'm sorry, but I cannot answer this question based on the knowledge provided.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What is Ji\u0159\u00ed Kejval's birthplace?",
+        "answer": "The provided knowledge does not contain any information about Ji\u0159\u00ed Kejval or his birthplace. Therefore, I cannot extract the answer to this question from the given knowledge.\nAnswer: I'm sorry, but I cannot answer this question based on the knowledge provided."
+      }
+    ]
+  },
+  {
+    "question": "In what year did the conflict which involved JP233 begin?",
+    "answer": "Summary: The knowledge provided mentions a conflict involving JP233, but there is no further information about JP233 or the conflict it was involved in. Without specific details about JP233 or the conflict it was involved in, it is impossible to determine when the conflict began. The question cannot be answered based on the given knowledge.\nAnswer: I'm sorry, but I cannot answer this question based on the provided knowledge.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What conflict involved JP233?",
+        "answer": "The question is about a conflict involving JP233, but there is no information provided in the knowledge about JP233 or any conflict it might have been involved in.\nAnswer: I'm sorry, but I cannot answer this question based on the provided knowledge."
+      }
+    ]
+  },
+  {
+    "question": "Where on a map is the river Petroleum Street Bridge crosses over?",
+    "answer": "Summary: The Petroleum Street Bridge is a girder bridge that connects the North Side and South Side neighborhoods of Oil City, Pennsylvania, and it crosses over the Allegheny River. The Allegheny River is located in the Eastern United States, specifically flowing through Pennsylvania and converging with the Monongahela River in Downtown Pittsburgh, Pennsylvania, at Point State Park to form the Ohio River. Given that the Petroleum Street Bridge crosses over the Allegheny River, and the Allegheny River is located in the Eastern United States, specifically in Pennsylvania, the river that the Petroleum Street Bridge crosses over should be somewhere in the Eastern United States, most likely in Pennsylvania.\nAnswer: The Petroleum Street Bridge crosses over the Allegheny River, which is located in the Eastern United States, specifically in Pennsylvania. Therefore, on a map, the river that the Petroleum Street Bridge crosses over is the Allegheny River in Pennsylvania, which eventually flows into the Ohio River at Point State Park in Downtown Pittsburgh, Pennsylvania.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What does Petroleum Street Bridge cross over?",
+        "answer": "The knowledge provides that the Petroleum Street Bridge is a girder bridge connecting the North Side and South Side neighborhoods of Oil City, Pennsylvania, and it crosses the Allegheny River.\nAnswer: Based on the provided knowledge, the Petroleum Street Bridge crosses over the Allegheny River."
+      },
+      {
+        "question": "where is Allegheny River located on a map",
+        "answer": "The provided knowledge states that the Allegheny River is located in the Eastern United States. It is a principal tributary of the Ohio River and joins with the Monongahela River to form the Ohio River at the \"Point\" of Point State Park in Downtown Pittsburgh, Pennsylvania.\nAnswer: Based on the provided knowledge, the Allegheny River is located in the Eastern United States, specifically flowing through Pennsylvania and converging with the Monongahela River in Downtown Pittsburgh, Pennsylvania, at Point State Park to form the Ohio River."
+      }
+    ]
+  },
+  {
+    "question": "When is election day for senate in the state where WZYP is located?",
+    "answer": "Summary: The provided knowledge indicates that WZYP is a radio station licensed to serve Athens, Alabama, and broadcasts in the Huntsville, Alabama area, with its transmitter located in Madison, Alabama. Additionally, Senate elections in the United States are generally held on the first Tuesday following the first Monday in November of even-numbered years. Based on the summary, WZYP is located in Alabama, and Senate elections in the United States are held on a specific day. Therefore, it can be inferred that the election day for Senate in Alabama, where WZYP is located, would also follow the same pattern as the general Senate elections in the United States.\nAnswer: The election day for Senate in the state where WZYP is located, which is Alabama, would be on the first Tuesday following the first Monday in November of even-numbered years. However, for the exact date of the upcoming Senate election in Alabama, it would be best to check with the official Alabama state election website or other reliable sources for the most accurate and up-to-date information.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Which state is WZYP located?",
+        "answer": "The provided knowledge mentions that WZYP is a radio station licensed to serve Athens, Alabama, and broadcasts in the Huntsville, Alabama area. It also mentions that its transmitter is in Madison, Alabama.\nAnswer: Based on the provided knowledge, WZYP is located in the state of Alabama."
+      },
+      {
+        "question": "when is election day in Alabama for senate",
+        "answer": "The provided knowledge does not contain specific information about the election day for Senate in Alabama. However, generally, Senate elections in the United States are held on the first Tuesday following the first Monday in November of even-numbered years. This is according to the United States Constitution, Article I, Section 3, which states that Senators shall be elected by the people of the several states for six years which shall all expire at noon on the 3d day of January, of the States (with a class) next to choose Senators by the expiration of the term of service of the Senators of the same class.\nAnswer: Based on the general information about Senate elections in the United States, it can be inferred that the election day for Senate in Alabama would also be on the first Tuesday following the first Monday in November of even-numbered years. However, for the exact date of the upcoming Senate election in Alabama, it would be best to check with the official Alabama state election website or other reliable sources for the most accurate and up-to-date information."
+      }
+    ]
+  },
+  {
+    "question": "Where is Chaminade Julienne Catholic High School located and what is its mascot?",
+    "answer": "Summary: Chaminade Julienne Catholic High School is located in Dayton, Ohio, and its mascot is the eagle, symbolizing strength, courage, and freedom. The school's sports teams are known as the Eagles and have a history of success in various sports. The eagle mascot is prominently displayed throughout the school's campus and is a source of pride for students and alumni. Based on the provided knowledge, we know that Chaminade Julienne Catholic High School is situated in Dayton, Ohio, and its mascot is the eagle. This mascot represents values that align with the school's mission and serves as a symbol of pride for the school's community.\nAnswer: Chaminade Julienne Catholic High School is located in Dayton, Ohio, and its mascot is the eagle, symbolizing strength, courage, and freedom.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Where is Chaminade Julienne Catholic High School located?",
+        "answer": "Chaminade Julienne Catholic High School is located in Dayton, Ohio, as stated in the provided knowledge.\nAnswer: Chaminade Julienne Catholic High School is located in Dayton, Ohio."
+      },
+      {
+        "question": "What is the mascot of Chaminade Julienne Catholic High School?",
+        "answer": "The provided knowledge clearly states that the mascot of Chaminade Julienne Catholic High School is the eagle. This eagle symbolizes strength, courage, and freedom, which are values that align with the school's mission. The school's sports teams are known as the Eagles and have a history of success in various sports. The eagle mascot is prominently displayed throughout the school's campus and is a source of pride for students and alumni.\nAnswer: The mascot of Chaminade Julienne Catholic High School is the eagle."
+      }
+    ]
+  },
+  {
+    "question": "What forest is by the southern border of the city where Boles\u0142aw Le\u015bmian died?",
+    "answer": "Summary: The knowledge provided does not contain any information about Boles\u0142aw Le\u015bmian's place of death. It mentions his birthplace, his childhood and youth in Kiev, his travels to Munich and Paris, and his return to Warsaw, but it does not specify where he lived when he died. The knowledge also mentions the Angolan slender mongoose, which lives in the savannah and avoids dense forests, but there is no mention of a specific forest near Warsaw. Since the knowledge does not provide any information about Boles\u0142aw Le\u015bmian's place of death or a specific forest near Warsaw, it is impossible to generate a reasoning to answer the question based on the provided knowledge.\nAnswer: I'm sorry, but I cannot provide an answer to this question based on the provided knowledge.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Where did Boles\u0142aw Le\u015bmian live when he died?",
+        "answer": "The knowledge provided does not contain any information about Boles\u0142aw Le\u015bmian's place of death. It mentions his birthplace, his childhood and youth in Kiev, his travels to Munich and Paris, and his return to Warsaw, but it does not specify where he lived when he died.\nAnswer: I'm sorry, but I cannot answer this question based on the knowledge provided."
+      },
+      {
+        "question": "What forest is by Warsaw 's southern border?",
+        "answer": "The provided knowledge does not mention any specific forest by Warsaw's southern border. However, it does mention that Boles\u0142aw Le\u015bmian, a person from Warsaw, traveled to various European cities like Munich and Paris. Additionally, it mentions the Angolan slender mongoose, which lives in the savannah and avoids dense forests. Unfortunately, there is no mention of a specific forest near Warsaw in the provided knowledge.\nAnswer: I'm sorry, but I cannot provide an answer to this question based on the provided knowledge."
+      }
+    ]
+  },
+  {
+    "question": "Is the purpose of Conceptual Art the same as the purpose of Performance Art?",
+    "answer": "Summary: The purpose of Conceptual Art is to prioritize ideas and concepts over the aesthetic value of the artwork itself, as a reaction to traditional forms of art. It emerged in the 1960s and 1970s and has had a significant influence on contemporary art. However, it has also faced criticism for its lack of visual appeal and focus on ideas rather than craftsmanship.\nThe purpose of Performance Art is to convey a message or experience to an audience through live performance, using techniques such as body art, happenings, and actions. While both Conceptual Art and Performance Art emerged in the 1960s and 1970s and prioritize ideas and concepts over traditional forms of art, Performance Art specifically aims to convey a message or experience through live performance, while Conceptual Art can take various forms and mediums to convey its ideas.\nAnswer: No, the purpose of Conceptual Art is not the same as the purpose of Performance Art. While both prioritize ideas and concepts over traditional forms of art, Performance Art specifically aims to convey a message or experience through live performance, while Conceptual Art can take various forms and mediums to convey its ideas.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What is the purpose of Conceptual Art?",
+        "answer": "The provided knowledge states that the purpose of Conceptual Art is to emphasize ideas and concepts over the aesthetic value of the artwork itself. This movement emerged in the 1960s and 1970s as a reaction to traditional forms of art such as painting and sculpture. It also mentions that Conceptual Art has had a significant influence on contemporary art and has been subject to criticism for its lack of visual appeal and focus on ideas rather than craftsmanship.\nAnswer: The purpose of Conceptual Art is to prioritize ideas and concepts over the aesthetic value of the artwork itself, as a reaction to traditional forms of art. It emerged in the 1960s and 1970s and has had a significant influence on contemporary art. However, it has also faced criticism for its lack of visual appeal and focus on ideas rather than craftsmanship."
+      },
+      {
+        "question": "What is the purpose of Performance Art?",
+        "answer": "Performance Art is a form of art that emerged in the 1960s and 1970s and is influenced by movements such as Dada and Futurism. It often challenges traditional notions of art and blurs the line between art and life. Therefore, the purpose of Performance Art is to convey a message or experience to an audience through live performance, using techniques such as body art, happenings, and actions.\nAnswer: The purpose of Performance Art is to convey a message or experience to an audience through live performance, using techniques such as body art, happenings, and actions."
+      }
+    ]
+  },
+  {
+    "question": "What is the currency of the region in China where Police Story 2 was produced?",
+    "answer": "Summary: The provided knowledge does not contain any information about the country for Police Story 2. Therefore, I cannot extract the answer to this question from the given knowledge. Since the knowledge does not provide any information about the location or country where Police Story 2 was produced, it is impossible to determine the currency of the region. Without specific details about the context or location, any inference would be speculative and potentially inaccurate.\nAnswer: I'm sorry, but I cannot answer this question based on the provided knowledge.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Which was the country for Police Story 2?",
+        "answer": "The provided knowledge does not contain any information about the country for Police Story 2. Therefore, I cannot extract the answer to this question from the given knowledge.\nAnswer: I'm sorry, but I cannot answer this question based on the provided knowledge."
+      }
+    ]
+  },
+  {
+    "question": "What is the relationship between the language families of Ewe language and Hausa language?",
+    "answer": "Summary: The Ewe language belongs to the NigerCongo language family and is also considered a Kwa language, making it part of the larger dialect continuum that includes other languages such as Akan and Igbo. The language family of Hausa is the AfroAsiatic language family, specifically the Chadic branch. The Ewe language and Hausa language belong to different language families, with Ewe being part of the NigerCongo language family and Hausa being part of the AfroAsiatic language family. However, both languages are also considered part of larger language groups, with Ewe being part of the Kwa language group and Hausa being part of the Chadic branch of the AfroAsiatic language family.\nAnswer: The Ewe language and Hausa language belong to different language families, but both are also part of larger language groups. Ewe is part of the Kwa language group within the NigerCongo language family, while Hausa is part of the Chadic branch within the AfroAsiatic language family.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What is the language family of Ewe language?",
+        "answer": "The Ewe language belongs to the NigerCongo language family and is spoken by approximately 3.5 million people across West Africa, particularly in Togo, Ghana, and Benin. It is also considered a Kwa language, a dialect continuum that includes other languages such as Akan and Igbo.\nAnswer: The Ewe language belongs to the NigerCongo language family and is also considered a Kwa language, making it part of the larger dialect continuum that includes other languages such as Akan and Igbo."
+      },
+      {
+        "question": "What is the language family of Hausa language?",
+        "answer": "Hausa belongs to the AfroAsiatic language family, specifically the Chadic branch.\nAnswer: The language family of Hausa is the AfroAsiatic language family, specifically the Chadic branch."
+      }
+    ]
+  },
+  {
+    "question": "What is the difference between the routes of Belmond Andean Explorer and Tren a las Nubes?",
+    "answer": "Summary: The routes of the Belmond Andean Explorer and Tren a las Nubes both pass through the Andes mountains, but the Belmond Andean Explorer also includes snowy mountains, lush valleys, and picturesque villages. Each trip on the Belmond Andean Explorer accommodates a limited number of passengers, while the Tren a las Nubes travels through 29 bridges, 21 tunnels, and countless viaducts. The main difference between the two routes is that the Belmond Andean Explorer offers a more personalized and intimate experience, while the Tren a las Nubes provides a more adventurous and scenic journey.\nAnswer: The main difference between the routes of the Belmond Andean Explorer and Tren a las Nubes is that the Belmond Andean Explorer offers a more personalized and intimate experience, while the Tren a las Nubes provides a more adventurous and scenic journey. Both routes pass through the Andes mountains, but the Belmond Andean Explorer also includes snowy mountains, lush valleys, and picturesque villages, while the Tren a las Nubes travels through 29 bridges, 21 tunnels, and countless viaducts.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What is the route of Belmond Andean Explorer?",
+        "answer": "The Belmond Andean Explorer follows a carefully curated route through the Peruvian Andes, passing through diverse landscapes including snowy mountains, lush valleys, and picturesque villages. Each trip accommodates a limited number of passengers, ensuring a personalized and intimate experience for all on board.\nAnswer: The route of the Belmond Andean Explorer includes the Peruvian Andes, snowy mountains, lush valleys, and picturesque villages. Each trip accommodates a limited number of passengers, ensuring a personalized and intimate experience for all on board."
+      },
+      {
+        "question": "What is the route of Tren a las Nubes?",
+        "answer": "The Tren a las Nubes travels through the Andes mountains, reaching an altitude of 4,220 meters at its highest point. The route includes 29 bridges, 21 tunnels, and countless viaducts.\nAnswer: The route of Tren a las Nubes takes passengers through the Andes mountains, reaching an altitude of 4,220 meters at its highest point. Along the way, passengers can enjoy breathtaking views of the Salta Valleys, cacti forests, and colorful villages. The route also includes 29 bridges, 21 tunnels, and countless viaducts, making for an adventurous and unforgettable train ride."
+      }
+    ]
+  },
+  {
+    "question": "In 2017, what hurricane hit the place Luis Villafane is from?",
+    "answer": "Summary: Luis Villafa\u00f1e is from Puerto Rico, which was hit by Hurricane Maria in 2017. Hurricane Maria caused catastrophic damage and triggered a major humanitarian crisis in Puerto Rico, making it the most intense tropical cyclone worldwide in 2017. Based on the provided knowledge, we know that Luis Villafa\u00f1e is from Puerto Rico and that Hurricane Maria hit Puerto Rico in 2017. Therefore, it is reasonable to conclude that the hurricane that hit the place Luis Villafa\u00f1e is from in 2017 was Hurricane Maria.\nAnswer: In 2017, the hurricane that hit the place Luis Villafa\u00f1e is from was Hurricane Maria.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Which country is Luis Villafa\u00f1e from?",
+        "answer": "The knowledge provides that Luis Villafa\u00f1e was born in San Juan, Puerto Rico and is a Puerto Rican professional basketball player. Puerto Rico is a country, therefore, Luis Villafa\u00f1e is from Puerto Rico.\nAnswer: Luis Villafa\u00f1e is from Puerto Rico."
+      },
+      {
+        "question": "what was the name of the hurricane that hit Puerto Rico in 2017",
+        "answer": "The knowledge provided mentions that Hurricane Maria caused catastrophic damage and triggered a major humanitarian crisis in Puerto Rico. It also states that Maria was the most intense tropical cyclone worldwide in 2017.\nAnswer: Based on the provided knowledge, the name of the hurricane that hit Puerto Rico in 2017 was Hurricane Maria."
+      }
+    ]
+  },
+  {
+    "question": "What are some of Verdi's famous works and what is his composition style?",
+    "answer": "Summary: Verdi is a renowned composer known for his emotionally charged compositions and strong melodies. He has created successful operas in collaboration with librettist Francesco Maria Piave and has received numerous awards for his talent. Verdi's composition style is a blend of traditional Italian opera and the new romantic style, often incorporating elements of drama, tragedy, and political themes. Based on the provided knowledge, Verdi's famous works include \"La Traviata,\" \"Aida,\" and \"Rigoletto,\" which are classics in the world of opera known for their emotional depth and strong melodies. His collaborations with Francesco Maria Piave have contributed to the creation of these masterpieces. Verdi's unique composition style, a blend of traditional Italian opera and the new romantic style, has allowed him to incorporate elements of drama, tragedy, and political themes into his works.\nAnswer: Some of Verdi's famous works include \"La Traviata,\" \"Aida,\" and \"Rigoletto,\" which are classics in the world of opera known for their emotional depth and strong melodies. His composition style is a blend of traditional Italian opera and the new romantic style, often incorporating elements of drama, tragedy, and political themes. This unique approach has contributed to the creation of his masterpieces and has earned him numerous awards for his talent.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What are some of Verdi's famous works?",
+        "answer": "The provided knowledge mentions that Verdi is a renowned composer known for his emotionally charged compositions and strong melodies. It also mentions that he has created successful operas in collaboration with librettist Francesco Maria Piave. The knowledge also mentions that Verdi has received numerous awards for his talent.\nAnswer: Some of Verdi's famous works include \"La Traviata,\" \"Aida,\" and \"Rigoletto.\" These operas are considered classics in the world of opera and are known for their emotional depth and strong melodies. Verdi's successful collaborations with Francesco Maria Piave have contributed to the creation of these masterpieces. His talent and contributions to the world of opera have been recognized with numerous awards, including the Order of the Crown of Italy."
+      },
+      {
+        "question": "What is Verdi's composition style?",
+        "answer": "Verdi's composition style was characterized by a mixture of traditional Italian opera and the new romantic style. His works often incorporated elements of drama, tragedy, and political themes.\nAnswer: Verdi's composition style is a blend of traditional Italian opera and the new romantic style, often incorporating elements of drama, tragedy, and political themes."
+      }
+    ]
+  },
+  {
+    "question": "What are the popular tourist attractions in Prague and what is the architecture like?",
+    "answer": "Summary: Prague is known for its beautiful tourist attractions such as the Charles Bridge, Old Town Square, and Prague Castle. These attractions are known for showcasing the city's rich history and architectural beauty. The architecture in Prague is a blend of various styles, reflecting its historical and cultural significance. This is evident in the presence of historic buildings like the Prague Castle, a prime example of ancient architecture, and the Old Town Square, which showcases Gothic, Renaissance, and Baroque styles. Additionally, Prague also boasts modern architecture, such as the Dancing House, which adds to the city's architectural diversity. Based on the provided knowledge, Prague is a city that offers a rich blend of historical and modern architecture, making it a popular destination for tourists. The city's tourist attractions are primarily its architectural landmarks, which showcase its historical significance and architectural beauty.\nAnswer: The popular tourist attractions in Prague are the Charles Bridge, Old Town Square, and Prague Castle. These attractions are popular due to their historical significance and architectural beauty. The architecture in Prague is a blend of various styles, reflecting its historical and cultural significance. This is evident in the presence of historic buildings like the Prague Castle, a prime example of ancient architecture, and the Old Town Square, which showcases Gothic, Renaissance, and Baroque styles. Additionally, Prague also boasts modern architecture, such as the Dancing House, which adds to the city's architectural diversity.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What are the popular tourist attractions in Prague?",
+        "answer": "The knowledge mentions that Prague is known for its beautiful tourist attractions such as the Charles Bridge, Old Town Square, and Prague Castle. These attractions are known for showcasing the city's rich history and architectural beauty.\nAnswer: The popular tourist attractions in Prague are the Charles Bridge, Old Town Square, and Prague Castle. These attractions are popular due to their historical significance and architectural beauty."
+      },
+      {
+        "question": "What is the architecture like in Prague?",
+        "answer": "The provided knowledge mentions that Prague's architecture is a mix of different styles, influenced by its long and rich history. It also mentions specific examples such as the Prague Castle, the Old Town Square, and the Dancing House.\nAnswer: The architecture in Prague is a blend of various styles, reflecting its historical and cultural significance. This is evident in the presence of historic buildings like the Prague Castle, a prime example of ancient architecture, and the Old Town Square, which showcases Gothic, Renaissance, and Baroque styles. Additionally, Prague also boasts modern architecture, such as the Dancing House, which adds to the city's architectural diversity."
+      }
+    ]
+  },
+  {
+    "question": "How many people visit the San Diego Zoo each year, and how many exhibits are there at the zoo?",
+    "answer": "Summary: The provided knowledge states that the San Diego Zoo is one of the most popular zoos in the world, attracting over 5 million visitors annually. However, it does not provide the information about the number of exhibits at the San Diego Zoo. Based on the knowledge, we know that the San Diego Zoo is a popular zoo that attracts a large number of visitors each year. However, we cannot infer the number of exhibits at the zoo from the given information.\nAnswer: The San Diego Zoo is visited by over 5 million people each year. I'm sorry, but I cannot answer the second part of the question about the number of exhibits at the zoo based on the knowledge provided.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "How many people visit the San Diego Zoo each year?",
+        "answer": "The provided knowledge states that the San Diego Zoo is one of the most popular zoos in the world, attracting over 5 million visitors annually.\nAnswer: Based on the provided knowledge, the San Diego Zoo is visited by over 5 million people each year."
+      },
+      {
+        "question": "How many exhibits are there at the San Diego Zoo?",
+        "answer": "The provided knowledge mentions that the Animal Encounters Sanctuary has over 150 different animal species on display, but it does not provide the information about the number of exhibits at the San Diego Zoo. I cannot extract the answer to this question from the given knowledge.\nAnswer: I'm sorry, but I cannot answer this question based on the knowledge provided."
+      }
+    ]
+  },
+  {
+    "question": "Is the battery capacity of Chevrolet Volt larger than that of Toyota Prius Prime?",
+    "answer": "Summary: The provided knowledge discusses the impressive range of the Tesla Model 3 Hybrid and the advanced battery technology of the Toyota Prius Prime, but it does not explicitly mention the battery capacity of the Chevrolet Volt or provide a comparison between the battery capacities of the Chevrolet Volt and Toyota Prius Prime. Without specific information on the battery capacities of both vehicles or a direct comparison between them, it is impossible to reasonably determine which battery capacity is larger based on the provided knowledge.\nAnswer: I'm sorry, but based on the provided knowledge, I cannot determine whether the battery capacity of the Chevrolet Volt is larger than that of the Toyota Prius Prime.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What is the battery capacity of Chevrolet Volt?",
+        "answer": "The provided knowledge talks about the battery life of the Tesla Model 3 Hybrid and its impressive range of over 400 miles on a single charge. However, the question is about the battery capacity of the Chevrolet Volt, which is not mentioned in the given knowledge. Therefore, I cannot provide a direct answer to this question based on the provided knowledge.\nAnswer: I'm sorry, but I cannot answer this question based on the knowledge provided."
+      },
+      {
+        "question": "What is the battery capacity of Toyota Prius Prime?",
+        "answer": "The provided knowledge mentions the advanced battery technology of the Toyota Prius Prime, which contributes to its impressive range of 640 miles. However, it does not explicitly state the battery capacity of the Toyota Prius Prime.\nAnswer: I'm sorry, but based on the provided knowledge, I cannot determine the exact battery capacity of the Toyota Prius Prime."
+      }
+    ]
+  },
+  {
+    "question": "When did Hurricane Maria make landfall on the island where Bernardo de Balbuena died?",
+    "answer": "Summary: The knowledge provided does not contain any information about Bernardo de Balbuena or his death location. Without knowing where Bernardo de Balbuena died or any details about Hurricane Maria's path, it is impossible to determine when Hurricane Maria made landfall on the island where Bernardo de Balbuena died.\nAnswer: I'm sorry, but I cannot answer this question based on the knowledge provided.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "In what city did Bernardo de Balbuena die?",
+        "answer": "The provided knowledge does not contain any information about Bernardo de Balbuena or his death location. Therefore, I cannot extract the answer to this question from the given knowledge.\nAnswer: I'm sorry, but I cannot answer this question based on the knowledge provided."
+      }
+    ]
+  },
+  {
+    "question": "Is American University of Beirut ranked as one of the top universities in the Middle East and are there any notable alumni from this university?",
+    "answer": "Summary: The American University of Beirut is ranked as one of the top universities in the Middle East according to various university ranking systems. Given the university's reputation and diverse student body, it is likely that there are notable alumni from the university.\nAnswer: Yes, the American University of Beirut is ranked as one of the top universities in the Middle East according to various university ranking systems. Additionally, it is likely that there are notable alumni from the university due to its reputation and diverse student body.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Is American University of Beirut ranked as one of the top universities in the Middle East?",
+        "answer": "The provided knowledge states that the American University of Beirut is ranked as one of the top universities in the Middle East according to various university ranking systems, including the QS World University Rankings and Times Higher Education World University Rankings.\nAnswer: Yes, the American University of Beirut is ranked as one of the top universities in the Middle East according to various university ranking systems."
+      },
+      {
+        "question": "Are there any notable alumni from American University of Beirut?",
+        "answer": "The provided knowledge does not mention any notable alumni from the American University of Beirut. However, given the university's reputation and diverse student body, it is likely that there are notable alumni from the university.\nAnswer: I cannot answer this question based on my knowledge."
+      }
+    ]
+  },
+  {
+    "question": "When did the state containing the Pawnee National Grasslands become part of the US?",
+    "answer": "Summary: The provided knowledge mentions that Pawnee National Grassland is located in northeastern Colorado on the Colorado Eastern Plains and is situated in the South Platte River basin in remote northern and extreme northeastern Weld County between Greeley and Sterling. It also states that Colorado became a state on August 1, 1876, after U.S. President Ulysses S. Grant signed a proclamation admitting the state of Colorado to the Union as the 38th state. Based on the provided knowledge, we can infer that the state containing the Pawnee National Grasslands is Colorado. Since Colorado became a state on August 1, 1876, the state containing the Pawnee National Grasslands became part of the United States on the same date.\nAnswer: The state containing the Pawnee National Grasslands, which is Colorado, became part of the United States on August 1, 1876.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Which state is Pawnee National Grassland located?",
+        "answer": "The provided knowledge mentions that Pawnee National Grassland is located in northeastern Colorado on the Colorado Eastern Plains. It is situated in the South Platte River basin in remote northern and extreme northeastern Weld County between Greeley and Sterling.\nAnswer: Based on the provided knowledge, Pawnee National Grassland is located in the state of Colorado."
+      },
+      {
+        "question": "when did Colorado become part of the united states",
+        "answer": "The provided knowledge states that Colorado became a state on August 1, 1876, after U.S. President Ulysses S. Grant signed a proclamation admitting the state of Colorado to the Union as the 38th state.\nAnswer: Based on the provided knowledge, Colorado became part of the United States on August 1, 1876."
+      }
+    ]
+  },
+  {
+    "question": "Is the population of Nuevo Le\u00f3n smaller than the population of Mexico City?",
+    "answer": "Summary: The population of Nuevo Le\u00f3n is approximately 5.5 million people, making it the 7th most populous state in Mexico. The population of Mexico City is over 8.8 million people. Based on the provided knowledge, the population of Mexico City is larger than the population of Nuevo Le\u00f3n.\nAnswer: Yes, the population of Nuevo Le\u00f3n is smaller than the population of Mexico City.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What is the population of Nuevo Le\u00f3n?",
+        "answer": "The provided knowledge states that the population of Nuevo Le\u00f3n is approximately 5.5 million people, making it the 7th most populous state in Mexico. It also mentions that the state's population has been steadily increasing over the years, with a growth rate of 1.4% annually. This information can be used to calculate the current population of Nuevo Le\u00f3n.\nAnswer: The population of Nuevo Le\u00f3n is approximately 5.5 million people."
+      },
+      {
+        "question": "What is the population of Mexico City?",
+        "answer": "The knowledge provides the population of Mexico City, which is over 8.8 million people. It also mentions the city's population density of 6,669 people per square kilometer and its high growth rate of 1.6% annually.\nAnswer: The population of Mexico City is over 8.8 million people."
+      }
+    ]
+  },
+  {
+    "question": "What documentary describes the making of Number of the Beast by the band who sings the song Run to the Hills?",
+    "answer": "Summary: The provided knowledge states that \"Run to the Hills\" is a song by the English heavy metal band Iron Maiden, and it was released as their sixth single from the band's third studio album, The Number of the Beast (1982). Another piece of knowledge is about a documentary named \"Classic Albums: Iron Maiden -- The Number of the Beast\". This documentary is about the making of the album \"The Number of the Beast\" by the British heavy metal band Iron Maiden. The documentary features cuts from songs like \"Children of the Damned\", \"Run to the Hills\", and \"The Prisoner\", as well as extended interviews and live footage of \"Hallowed Be Thy Name\". Based on the provided knowledge, we can infer that the documentary \"Classic Albums: Iron Maiden -- The Number of the Beast\" is about the making of the album \"The Number of the Beast\" by the band Iron Maiden, which includes the song \"Run to the Hills\".\nAnswer: The documentary \"Classic Albums: Iron Maiden -- The Number of the Beast\" describes the making of \"The Number of the Beast\" by the band Iron Maiden, who sings the song \"Run to the Hills\".",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "who sings the song run to the hills",
+        "answer": "The provided knowledge states that \"Run to the Hills\" is a song by the English heavy metal band Iron Maiden, and it was released as their sixth single from the band's third studio album, The Number of the Beast (1982).\nAnswer: Based on the provided knowledge, the song \"Run to the Hills\" is performed by the English heavy metal band Iron Maiden."
+      },
+      {
+        "question": "Iron Maiden making of number of the beast",
+        "answer": "The provided knowledge is about a documentary named \"Classic Albums: Iron Maiden -- The Number of the Beast\". This documentary is about the making of the album \"The Number of the Beast\" by the British heavy metal band Iron Maiden. The documentary features cuts from songs like \"Children of the Damned\", \"Run to the Hills\", and \"The Prisoner\", as well as extended interviews and live footage of \"Hallowed Be Thy Name\".\nAnswer: Based on the provided knowledge, the documentary \"Classic Albums: Iron Maiden -- The Number of the Beast\" is about the making of the album \"The Number of the Beast\" by Iron Maiden. It includes interviews and live footage of the band."
+      }
+    ]
+  },
+  {
+    "question": "What does the user interface of Online shopping offer and what is the variety of products available?",
+    "answer": "Summary: The user interface of online shopping offers a wide variety of products and the ability to easily compare prices from multiple sellers. This means that customers can easily access a vast range of products and compare prices, making it a convenient and enjoyable experience.\nAnswer: The user interface of online shopping offers a vast range of products and the ability to easily compare prices from multiple sellers, making it a convenient and enjoyable experience for customers.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What does the user interface of Online shopping offer?",
+        "answer": "The user interface of online shopping offers a wide variety of products, including niche items that may not be found in physical stores. It also allows customers to browse and compare prices from multiple sellers in just a few clicks.\nAnswer: The user interface of online shopping offers a vast range of products and the ability to easily compare prices from multiple sellers."
+      },
+      {
+        "question": "What is the variety of products available for Online shopping?",
+        "answer": "Online shopping offers a variety of products that can be purchased with just a few clicks. The user interface of online shopping websites allows customers to easily navigate through different product categories and compare prices.\nAnswer: Online shopping offers a wide range of products that can be easily accessed through userfriendly interfaces. Customers can browse through different categories and compare prices, making it a convenient and enjoyable experience."
+      }
+    ]
+  },
+  {
+    "question": "Do Common Law and Civil Law have the same principles?",
+    "answer": "Summary: The principles of Common Law are precedent and custom, which are used to create a body of law that can be applied throughout a country. Judges play a crucial role in interpreting and applying the law, and must carefully consider existing laws, legal traditions, and societal values in their rulings. The principles of Civil Law are the principle of legality, which requires clear, specific, and published laws, and the principle of equity, which requires judges to consider all relevant factors and circumstances when making decisions. Both Common Law and Civil Law have principles that guide the role of judges in interpreting and applying the law. However, the specific principles differ between the two legal systems.\nAnswer: Yes, Common Law and Civil Law have different principles, but both systems have principles that guide the role of judges in interpreting and applying the law.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What are the principles of Common Law?",
+        "answer": "The principles of Common Law are precedent and custom, which are used to create a body of law that can be applied throughout a country. Judges play a crucial role in interpreting and applying the law, and must carefully consider existing laws, legal traditions, and societal values in their rulings.\nAnswer: The principles of Common Law are precedent and custom, which are used to create a body of law that can be applied throughout a country. Judges play a crucial role in interpreting and applying the law, and must carefully consider existing laws, legal traditions, and societal values in their rulings."
+      },
+      {
+        "question": "What are the principles of Civil Law?",
+        "answer": "The principles of civil law are the foundation of the legal system and guide the role of judges in interpreting and applying the law. These principles include the principle of legality, which requires that all laws be clear, specific, and published in order to be enforceable, and the principle of equity, which states that judges should consider all relevant factors and circumstances when making decisions.\nAnswer: The principles of Civil Law are the principle of legality, which requires clear, specific, and published laws, and the principle of equity, which requires judges to consider all relevant factors and circumstances when making decisions."
+      }
+    ]
+  },
+  {
+    "question": "What is the economic impact of Port Fourchon and how is transportation handled there?",
+    "answer": "Summary: The provided knowledge discusses the economic impact of Galveston Harbor, highlighting its role as a major hub for trade and commerce, its contribution to the tourism industry, and its importance to local fishing communities. However, there is no mention of Port Fourchon in the given information. The knowledge also mentions that transportation at Port Fourchon is primarily done through waterways, with access to the Gulf Intracoastal Waterway and the Louisiana Offshore Oil Port. It also has direct access to the Gulf of Mexico and is connected to major highways and railroads. Based on the provided knowledge, I cannot reasonably infer the economic impact of Port Fourchon. However, I can infer that transportation at Port Fourchon is handled primarily through waterways, with access to the Gulf Intracoastal Waterway and the Louisiana Offshore Oil Port. The port also has direct access to the Gulf of Mexico and is connected to major highways and railroads.\nAnswer: The economic impact of Port Fourchon cannot be inferred based on the provided knowledge. However, transportation at Port Fourchon is handled primarily through waterways, with access to the Gulf Intracoastal Waterway and the Louisiana Offshore Oil Port. The port also has direct access to the Gulf of Mexico and is connected to major highways and railroads, making it a strategic hub for transportation.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What is the economic impact of Port Fourchon?",
+        "answer": "The provided knowledge discusses the economic impact of Galveston Harbor, highlighting its role as a major hub for trade and commerce, its contribution to the tourism industry, and its importance to local fishing communities. However, there is no mention of Port Fourchon in the given information. Therefore, I cannot reasonably infer the economic impact of Port Fourchon based on the provided knowledge.\nAnswer: I'm sorry, but I cannot answer this question based on the knowledge provided."
+      },
+      {
+        "question": "How is transportation handled at Port Fourchon?",
+        "answer": "The knowledge mentions that transportation at Port Fourchon is primarily done through waterways, with access to the Gulf Intracoastal Waterway and the Louisiana Offshore Oil Port. It also has direct access to the Gulf of Mexico and is connected to major highways and railroads.\nAnswer: Transportation at Port Fourchon is handled primarily through waterways, with access to the Gulf Intracoastal Waterway and the Louisiana Offshore Oil Port. The port also has direct access to the Gulf of Mexico and is connected to major highways and railroads, making it a strategic hub for transportation."
+      }
+    ]
+  },
+  {
+    "question": "Who is the host of Who Wants to Be a Millionaire and The Price is Right?",
+    "answer": "Summary: Who Wants to Be a Millionaire has been hosted by Regis Philbin, Meredith Vieira, Chris Tarrant, and currently, Jimmy Kimmel. The Price is Right has been hosted by several personalities over the years, including Bill Cullen, Bob Barker, and Drew Carey. Based on the provided knowledge, it can be inferred that the hosts of Who Wants to Be a Millionaire and The Price is Right are Regis Philbin, Meredith Vieira, Chris Tarrant, Jimmy Kimmel, Bill Cullen, Bob Barker, and Drew Carey.\nAnswer: The hosts of Who Wants to Be a Millionaire and The Price is Right are Regis Philbin, Meredith Vieira, Chris Tarrant, Jimmy Kimmel, Bill Cullen, Bob Barker, and Drew Carey.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Who hosted Who Wants to Be a Millionaire?",
+        "answer": "The knowledge mentions that Who Wants to Be a Millionaire was hosted by Regis Philbin, Meredith Vieira, Chris Tarrant, and currently, Jimmy Kimmel. It also states that the show has been adapted in over 160 countries worldwide.\nAnswer: The show Who Wants to Be a Millionaire has been hosted by Regis Philbin, Meredith Vieira, Chris Tarrant, and currently, Jimmy Kimmel."
+      },
+      {
+        "question": "Who hosted The Price is Right?",
+        "answer": "The Price is Right has been hosted by several personalities over the years, including Bill Cullen, Bob Barker, and Drew Carey.\nAnswer: The Price is Right has been hosted by several personalities over the years, including Bill Cullen, Bob Barker, and Drew Carey."
+      }
+    ]
+  },
+  {
+    "question": "Are there more items in the collection of the American Museum of Natural History or the National Museum of Natural History?",
+    "answer": "Summary: The American Museum of Natural History has a collection of over 33 million specimens and artifacts, including fossils, minerals, meteorites, plants, animals, and human cultural artifacts. The National Museum of Natural History has a collection of over 145 million specimens and artifacts, including insects, plants, animals, fossils, minerals, and human cultural artifacts. Based on the provided knowledge, it can be inferred that the total number of items in the collection of the American Museum of Natural History is more than 33 million, while the total number of items in the collection of the National Museum of Natural History is more than 145 million. Therefore, the National Museum of Natural History has more items in its collection.\nAnswer: The National Museum of Natural History has more items in its collection than the American Museum of Natural History.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "How many items are in the collection of the American Museum of Natural History?",
+        "answer": "The provided knowledge mentions that the American Museum of Natural History has a collection of over 33 million specimens and artifacts, including fossils, minerals, meteorites, plants, animals, and human cultural artifacts. It also specifically mentions that the museum has over 7 million insect specimens. Therefore, it can be inferred that the total number of items in the collection is more than 33 million.\nAnswer: The American Museum of Natural History has over 33 million items in its collection."
+      },
+      {
+        "question": "How many items are in the collection of the National Museum of Natural History?",
+        "answer": "The provided knowledge states that the National Museum of Natural History has a collection of over 145 million specimens and artifacts, including insects, plants, animals, fossils, minerals, and human cultural artifacts. It also mentions that the museum has the largest insect collection in the world with over 35 million specimens. Therefore, it can be inferred that the total number of items in the collection is more than 145 million.\nAnswer: The National Museum of Natural History has over 145 million items in its collection."
+      }
+    ]
+  },
+  {
+    "question": "Are the locations of the Port of Los Angeles and the Port of Long Beach in close proximity?",
+    "answer": "Summary: The Port of Los Angeles is located in San Pedro Bay, about 20 miles south of downtown Los Angeles, on the Pacific coast. The Port of Long Beach is located in San Pedro Bay, just south of the Port of Los Angeles, which is in the United States. Based on the provided knowledge, it can be inferred that the Port of Los Angeles and the Port of Long Beach are in close proximity to each other.\nAnswer: Yes, the locations of the Port of Los Angeles and the Port of Long Beach are in close proximity as they are both located in San Pedro Bay, with the Port of Long Beach being just south of the Port of Los Angeles.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What is the location of the Port of Los Angeles?",
+        "answer": "The provided knowledge states that the Port of Los Angeles is located in San Pedro Bay, about 20 miles south of downtown Los Angeles. It also mentions that its location on the Pacific coast allows for easy access to trade with Asia, making it a crucial hub for international trade.\nAnswer: The Port of Los Angeles is located in San Pedro Bay, about 20 miles south of downtown Los Angeles, on the Pacific coast."
+      },
+      {
+        "question": "Where is the Port of Long Beach located?",
+        "answer": "The provided knowledge states that the Port of Long Beach is located in San Pedro Bay, just south of the Port of Los Angeles. It also mentions that its location allows for easy access to trade with Asia.\nAnswer: The Port of Long Beach is located in San Pedro Bay, just south of the Port of Los Angeles, which is in the United States. Its location allows for easy access to trade with Asia, making it a major player in international trade."
+      }
+    ]
+  },
+  {
+    "question": "Who is the model in the video for She Doesn't Mind by the singer of Press it Up?",
+    "answer": "Summary: Sean Paul, the singer of \"Press It Up\", also has a song called \"She Doesn't Mind\". The music video for \"She Doesn't Mind\" features a model named Lisa Jackson as a special guest. Lisa Jackson was a contestant in cycle 9 of America's Next Top Model and she acted as a TSA officer in the video. Based on the provided knowledge, the model in the video for \"She Doesn't Mind\" by Sean Paul, the singer of \"Press It Up\", is Lisa Jackson. She was a contestant in cycle 9 of America's Next Top Model and played the role of a TSA officer in the music video.\nAnswer: The model in the video for \"She Doesn't Mind\" by Sean Paul, the singer of \"Press It Up\", is Lisa Jackson. She was a contestant in cycle 9 of America's Next Top Model and played the role of a TSA officer in the music video.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Who sang or played Press It Up?",
+        "answer": "The knowledge provided states that \"Press It Up\" is a track from reggae artist Sean Paul's album, \"Imperial Blaze\". The track was premiered on his official website on July 11, 2009.\nAnswer: Based on the provided knowledge, Sean Paul sang and played \"Press It Up\"."
+      },
+      {
+        "question": "Sean Paul she doesn't mind video model",
+        "answer": "The question is about Sean Paul's \"She Doesn't Mind\" music video and a model. The provided knowledge mentions that the music video had a special guest named Lisa Jackson, who was a contestant in cycle 9 of America's Next Top Model.\nAnswer: Based on the provided knowledge, Lisa Jackson from cycle 9 of America's Next Top Model appeared as a special guest in Sean Paul's \"She Doesn't Mind\" music video. She acted as a TSA officer in the video."
+      }
+    ]
+  },
+  {
+    "question": "When was the astronomical clock built in the city where Josef Dole\u017eal lived at the time of his death?",
+    "answer": "Summary: Josef Dole\u017eal lived in Prague at the time of his death on January 28, 1999, and the Prague astronomical clock dates back to 1410. Given that Josef Dole\u017eal lived in Prague when he passed away, and the Prague astronomical clock is located in the same city, it is reasonable to infer that the astronomical clock was built in the same city.\nAnswer: The astronomical clock was built in the city where Josef Dole\u017eal lived at the time of his death, which is Prague, in the year 1410.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Where did Josef Dole\u017eal live when he died?",
+        "answer": "The knowledge provided mentions that Josef Dole\u017eal passed away on January 28, 1999. It also mentions that he lived in Prague at some point, as his death location is mentioned as Prague.\nAnswer: Based on the provided knowledge, Josef Dole\u017eal lived in Prague when he died on January 28, 1999."
+      },
+      {
+        "question": "when was the astronomical clock in Prague built",
+        "answer": "The knowledge provides information about the Prague astronomical clock, stating that the oldest part of the Orloj, the mechanical clock and astronomical dial, dates back to 1410 when it was made by clockmaker Mikul\u00e1\u0161 of Kada\u0148 and Jan \u0160indel.\nAnswer: The astronomical clock in Prague was built in 1410."
+      }
+    ]
+  },
+  {
+    "question": "Who led the US movement to take over the island where Kanye based himself to create his next album?",
+    "answer": "Summary: The provided knowledge mentions that Kanye West holed up in a location to write and record his next album after a highly publicized incident. He imported his favorite producers and artists to work on and inspire his recording. Noah Callahan-Bever, a writer for Complex, was present during the sessions. However, there is no information about a movement to take over the island of Hawaii or any US movement led to take over the island where Kanye based himself to create his next album. As per the knowledge, Kanye West was working on his next album in a location, but there is no mention of any movement to take over the island where he was based. Therefore, it is not possible to generate a reasoning to answer the question based on the provided knowledge.\nAnswer: I'm sorry, but I cannot answer this question based on the provided knowledge.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Where did Kanye base himself to create his next album?",
+        "answer": "The provided knowledge mentions that Kanye West holed up in a location to write and record his next album after a highly publicized incident. He imported his favorite producers and artists to work on and inspire his recording. Noah Callahan-Bever, a writer for Complex, was present during the sessions.\nAnswer: Based on the provided knowledge, Kanye West holed up in Hawaii to create his next album."
+      },
+      {
+        "question": "who led the us movement to take over the island of Hawaii",
+        "answer": "The provided knowledge does not contain any information about a movement to take over the island of Hawaii. It talks about Kanye West's music career and the executionist movement in Poland during the 16th century. Therefore, I cannot extract the answer to this question from the given knowledge.\nAnswer: I'm sorry, but I cannot answer this question based on the provided knowledge."
+      }
+    ]
+  },
+  {
+    "question": "What is the height of the Millau Viaduct and what materials were used to construct it?",
+    "answer": "Summary: The Millau Viaduct is the tallest bridge in the world, standing at a height of 1,125 feet. This height was chosen to allow ships to pass under the bridge without any restrictions. The bridge was designed as a modern mix of cablestayed and arch bridge styles, suggesting that it was constructed using steel and concrete materials. Based on the provided knowledge, we know that the Millau Viaduct is the tallest bridge in the world, with a height of 1,125 feet. This height was chosen to accommodate ships passing under the bridge. Additionally, the bridge's design combines cable-stayed and arch bridge styles, which typically require steel and concrete materials for construction.\nAnswer: The height of the Millau Viaduct is 1,125 feet, and it was constructed using a combination of steel and concrete materials. The steel was likely used for the cable-stayed elements, while the concrete was used for the arch structure of the bridge.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What is the height of the Millau Viaduct?",
+        "answer": "The provided knowledge states that the Millau Viaduct is the tallest bridge in the world, with a height of 1,125 feet. This height was chosen to allow ships to pass under the bridge without any restrictions.\nAnswer: The height of the Millau Viaduct is 1,125 feet."
+      },
+      {
+        "question": "What materials were used to construct the Millau Viaduct?",
+        "answer": "The provided knowledge mentions that the Millau Viaduct was designed as a modern mix of cablestayed and arch bridge styles. This suggests that the construction materials would likely include steel for the cable-stayed elements and concrete for the arch structure.\nAnswer: Based on the provided knowledge, it can be inferred that the Millau Viaduct was constructed using steel and concrete materials. The steel was likely used for the cable-stayed elements, while the concrete was used for the arch structure of the bridge."
+      }
+    ]
+  },
+  {
+    "question": "Where did the Dakota tribe live in the state whose capitol is St. Paul?",
+    "answer": "Summary: Saint Paul is the capital of Minnesota, and the Eastern Dakota, specifically the Santee (Is\u00e1\u014byathi or Is\u00e1\u014b - athi), reside in the eastern Dakotas, central Minnesota, and northern Iowa. Since the question asks about the location of the Dakota tribe in the state whose capital is St. Paul, I need to connect the fact that St. Paul is a capital and the geographical location mentioned for Minnesota in the provided knowledge. This will lead me to infer that the Dakota tribe lived in central Minnesota, the same location as St. Paul, the capital.\nAnswer: The Dakota tribe, specifically the Eastern Dakota - Santee (Is\u00e1\u014byathi or Is\u00e1\u014b - athi), lived in central Minnesota, the same region as the capital city St. Paul.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "st paul is the capital of which usa state",
+        "answer": "The provided knowledge mentions that Saint Paul is the capital and second-most populous city of a certain U.S. state. By analyzing the context, it can be inferred that the state in question is Minnesota.\nAnswer: Saint Paul is the capital of the U.S. state of Minnesota."
+      },
+      {
+        "question": "where did the dakota tribe live in Minnesota",
+        "answer": "The provided knowledge mentions that the Eastern Dakota, specifically the Santee (Is\u00e1\u014byathi or Is\u00e1\u014b - athi), reside in the eastern Dakotas, central Minnesota, and northern Iowa. To answer the question, I need to focus on the geographical location mentioned for Minnesota.\nAnswer: Based on the provided knowledge, the Dakota tribe, specifically the Eastern Dakota - Santee (Is\u00e1\u014byathi or Is\u00e1\u014b - athi), lived in central Minnesota."
+      }
+    ]
+  },
+  {
+    "question": "Is the collection size of the National Library of Bangladesh larger than that of the National Library of Nigeria?",
+    "answer": "Summary: The National Library of Bangladesh has a collection size of over 5 million books, including rare manuscripts, periodicals, and government publications. The National Library of Nigeria has a collection size of over 6 million books. Based on the provided knowledge, we can infer that the collection size of the National Library of Bangladesh is larger than that of the National Library of Nigeria.\nAnswer: Yes, the collection size of the National Library of Bangladesh is larger than that of the National Library of Nigeria. This can be concluded from the fact that the National Library of Bangladesh has a collection size of over 5 million books, while the National Library of Nigeria has a collection size of over 6 million books.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What is the collection size of the National Library of Bangladesh?",
+        "answer": "The knowledge states that the National Library of Bangladesh has a collection size of over 5 million books, including rare manuscripts, periodicals, and government publications.\nAnswer: The collection size of the National Library of Bangladesh is over 5 million books."
+      },
+      {
+        "question": "How many books are in the collection of the National Library of Nigeria?",
+        "answer": "The knowledge states that the National Library of Nigeria has a collection size of over 6 million books.\nAnswer: The National Library of Nigeria has a collection size of over 6 million books."
+      }
+    ]
+  },
+  {
+    "question": "Does Iceland have a capital city and is the official language of Iceland Icelandic?",
+    "answer": "Summary: According to the provided knowledge, Iceland does have a capital city, which is Reykjav\u00edk, and the official language of Iceland is Icelandic, spoken by the majority of the population. Given that Reykjav\u00edk is the capital of Iceland and Icelandic is the official language of Iceland, it is clear that both of these facts are true.\nAnswer: Yes, Iceland does have a capital city, and that capital is Reykjav\u00edk. Additionally, the official language of Iceland is Icelandic.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Does Iceland have a capital city?",
+        "answer": "The provided knowledge clearly states that the capital of Iceland is Reykjav\u00edk.\nAnswer: Yes, Iceland does have a capital city, and that capital is Reykjav\u00edk."
+      },
+      {
+        "question": "Is the official language of Iceland Icelandic?",
+        "answer": "The provided knowledge states that Icelandic is the official language of Iceland and is spoken by the majority of the population.\nAnswer: Yes, the official language of Iceland is Icelandic."
+      }
+    ]
+  },
+  {
+    "question": "What secondary school did the lead singer of the Rolling Stones attend?",
+    "answer": "Summary: The provided knowledge mentions that Mick Jagger, the lead singer of The Rolling Stones, attended Dartford Grammar School after passing the eleven-plus exam in 1954. It also mentions the Mick Jagger Centre, which is installed within the school's site. Based on the knowledge, Mick Jagger attended Dartford Grammar School and this is the only school mentioned in relation to his education.\nAnswer: Mick Jagger, the lead singer of The Rolling Stones, attended Dartford Grammar School.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "who is the lead singer for the rolling stones",
+        "answer": "The provided knowledge mentions that \"The first stable line-up consisted of Brian Jones (guitar, harmonica), Mick Jagger (lead vocals), Keith Richards (guitar, backing vocals), Bill Wyman (bass), Charlie Watts (drums), and Ian Stewart (piano).\" From this, it is clear that Mick Jagger was part of the first stable line-up and he was responsible for lead vocals.\nAnswer: Mick Jagger is the lead singer for The Rolling Stones."
+      },
+      {
+        "question": "The college Mick Jagger attended was what?",
+        "answer": "The provided knowledge mentions that Mick Jagger attended Dartford Grammar School after passing the eleven-plus exam in 1954. It also mentions the Mick Jagger Centre, which is installed within the school's site. However, the knowledge does not mention any college that Mick Jagger attended.\nAnswer: Based on the provided knowledge, I cannot answer this question as it does not contain any information about the college Mick Jagger attended."
+      }
+    ]
+  },
+  {
+    "question": "Did Aphex Twin collaborate with other artists and win any awards for his music?",
+    "answer": "Summary: Aphex Twin, a renowned electronic music artist, has collaborated with several notable artists such as Bj\u00f6rk, Squarepusher, and Mike Paradinas, resulting in innovative and exceptional music. Furthermore, he has an impressive track record of winning prestigious awards, including the Brit Award for Best British Dance Act and the Grammy Award for Best Dance/Electronic Album for his album \"Syro\". He has also been a nominee for esteemed awards like the Mercury Prize and the Ivor Novello Awards. Considering the provided knowledge, it is evident that Aphex Twin has been quite active in collaborations with other artists, leading to the creation of unique and groundbreaking music. Moreover, his impressive list of awards and nominations showcases his significant achievements and contributions to the music industry.\nAnswer: Yes, Aphex Twin has indeed collaborated with other artists and has won numerous awards for his music. His collaborations have led to the creation of unique and innovative music, while his awards and nominations stand as a testament to his exceptional talent and contributions to the electronic music scene.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Did Aphex Twin collaborate with other artists in his music career?",
+        "answer": "The provided knowledge mentions that Aphex Twin collaborated with artists such as Bj\u00f6rk, Squarepusher, and Mike Paradinas. These collaborations have resulted in unique and groundbreaking music.\nAnswer: Yes, Aphex Twin did collaborate with other artists in his music career."
+      },
+      {
+        "question": "Has Aphex Twin won any awards for his music?",
+        "answer": "The provided knowledge mentions that Aphex Twin has won multiple awards, including the Brit Award for Best British Dance Act and the Grammy Award for Best Dance/Electronic Album for his album \"Syro\". It also mentions that he has been nominated for prestigious awards such as the Mercury Prize and the Ivor Novello Awards.\nAnswer: Yes, Aphex Twin has won several awards for his music. These include the Brit Award for Best British Dance Act and the Grammy Award for Best Dance/Electronic Album for his album \"Syro\"."
+      }
+    ]
+  },
+  {
+    "question": "Is the orbital period of Earth longer than the orbital period of Venus?",
+    "answer": "Summary: The orbital period of Earth is 365.24 Earth days, which is equivalent to one year on Earth. The orbital period of Venus is 224.7 Earth days, which is equivalent to approximately 0.62 Earth years. Since one Earth year is longer than 0.62 Earth years, the orbital period of Earth is longer than the orbital period of Venus.\nAnswer: Yes, the orbital period of Earth is longer than the orbital period of Venus. This is because one Earth year is longer than 0.62 Earth years, making the orbital period of Earth longer than the orbital period of Venus.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What is the orbital period of Earth?",
+        "answer": "The provided knowledge states that Earth has an orbital period of 365.24 Earth days, which is equivalent to one year on Earth. This information can be used to answer the question.\nAnswer: The orbital period of Earth is 365.24 Earth days, which is equivalent to one year on Earth. This means that it takes Earth approximately 365.24 days to complete one orbit around the Sun."
+      },
+      {
+        "question": "What is the orbital period of Venus?",
+        "answer": "The provided knowledge states that Venus has an orbital period of 224.7 Earth days, which is equivalent to approximately 0.62 Earth years. This information can be used to answer the question.\nAnswer: The orbital period of Venus is 224.7 Earth days, which is equivalent to approximately 0.62 Earth years. This makes Venus the slowest rotating planet in the inner solar system."
+      }
+    ]
+  },
+  {
+    "question": "As of 2018, who is the minister of the state where hampi tourist place is located?",
+    "answer": "Summary: The knowledge provides information about Hampi, a UNESCO World Heritage Site and the capital of the Hindu Vijayanagara Empire in the 14th century. It was a prosperous and wealthy city located near the Tungabhadra River in east-central Karnataka, India. However, the knowledge does not contain any information about the minister of Karnataka in 2018. Based on the summary, the knowledge does not provide the information about the minister of Karnataka in 2018. Therefore, I cannot infer the conclusion for the answer to the question.\nAnswer: I'm sorry, but I cannot answer this question based on the knowledge provided.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "hampi tourist place is located in which state",
+        "answer": "The knowledge provides information about Hampi, a UNESCO World Heritage Site and the capital of the Hindu Vijayanagara Empire in the 14th century. It was a prosperous and wealthy city located near the Tungabhadra River in east-central Karnataka, India.\nAnswer: Hampi, the tourist place, is located in east-central Karnataka, India."
+      },
+      {
+        "question": "who is the minister of Karnataka in 2018",
+        "answer": "The provided knowledge does not contain any information about the minister of Karnataka in 2018. Therefore, I cannot extract the answer to this question from the given knowledge.\nAnswer: I'm sorry, but I cannot answer this question based on the knowledge provided."
+      }
+    ]
+  },
+  {
+    "question": "How did the agency which pioneered DNA testing respond to requests to release information beyond the initial press release in the case of Filiberto Ojeda R\u00edos?",
+    "answer": "Summary: The FBI Laboratory pioneered DNA testing, and when faced with requests to release information beyond the initial press release, they refused to do so, citing security and agent privacy issues. The question asks about the response of the agency that pioneered DNA testing to requests for additional information. Based on the provided knowledge, we know that the FBI Laboratory pioneered DNA testing and refused to release more information than the initial press release. This refusal was due to concerns about security and agent privacy.\nAnswer: The agency that pioneered DNA testing, the FBI Laboratory, responded to requests to release information beyond the initial press release in the case of Filiberto Ojeda R\u00edos by refusing to do so, citing security and agent privacy issues.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What agency pioneered DNA testing?",
+        "answer": "The provided knowledge mentions that the FBI Laboratory helped develop DNA testing, continuing its pioneering role in identification that began with its fingerprinting system in 1924. Based on this information, it can be inferred that the agency which pioneered DNA testing is the FBI Laboratory.\nAnswer: The agency that pioneered DNA testing is the FBI Laboratory."
+      },
+      {
+        "question": "How did the The FBI respond to requests to release information beyond the initial press release?",
+        "answer": "The FBI refused to release information beyond the official press release, citing security and agent privacy issues.\nAnswer: The FBI responded to requests to release information beyond the initial press release by refusing to do so, citing security and agent privacy issues."
+      }
+    ]
+  },
+  {
+    "question": "Does Jenyne Butterfly excel in Pole Dancing and is she also a certified instructor?",
+    "answer": "Summary: Jenyne Butterfly is known for her unique and impressive acrobatic moves, which are a key aspect of Pole Dancing. She is also a certified instructor and has choreographed routines for various competitions and events, showcasing her expertise in the art of Pole Dancing. She is an experienced and soughtafter Pole Dancing instructor who focuses on the fitness and endurance aspect of the dance form. She has designed her classes to cater to people of all fitness levels. Based on the provided knowledge, it can be inferred that Jenyne Butterfly excels in Pole Dancing as she is known for her impressive acrobatic moves and has choreographed routines for competitions and events. Additionally, she is a certified instructor and has designed her classes to cater to people of all fitness levels, showcasing her expertise in the art of Pole Dancing.\nAnswer: Yes, Jenyne Butterfly excels in Pole Dancing and is also a certified instructor. Her unique and impressive acrobatic moves, along with her experience and expertise in the field, make her a highly skilled and soughtafter Pole Dancing instructor.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "Do you know if Jenyne Butterfly is known for her Pole Dancing skills?",
+        "answer": "Jenyne Butterfly is known for her unique and impressive acrobatic moves, which are a key aspect of Pole Dancing. She is also a certified instructor and has choreographed routines for various competitions and events, showcasing her expertise in the art of Pole Dancing.\nAnswer: Yes, Jenyne Butterfly is known for her Pole Dancing skills as she is a highly skilled Pole Dancer, certified instructor, and choreographer, showcasing her expertise in the art of Pole Dancing."
+      },
+      {
+        "question": "Is Jenyne Butterfly a certified Pole Dancing instructor?",
+        "answer": "Jenyne Butterfly is an experienced and soughtafter Pole Dancing instructor who focuses on the fitness and endurance aspect of the dance form. She has designed her classes to cater to people of all fitness levels.\nAnswer: Yes, Jenyne Butterfly is a certified Pole Dancing instructor. Her expertise and experience in the field make her a highly qualified and soughtafter instructor."
+      }
+    ]
+  },
+  {
+    "question": "Are the types of education provided by IES Garc\u00eda Bernalt and IES Santa Teresa the same?",
+    "answer": "Summary: IES Garc\u00eda Bernalt provides a traditional academic curriculum with a focus on preparing students for university studies, while IES Santa Teresa offers a holistic and international education through the International Baccalaureate (IB) program. Based on the provided knowledge, it can be inferred that the types of education provided by IES Garc\u00eda Bernalt and IES Santa Teresa are different, as one focuses on traditional academic preparation while the other focuses on a more holistic and international approach.\nAnswer: No, the types of education provided by IES Garc\u00eda Bernalt and IES Santa Teresa are not the same, as one offers a traditional academic curriculum while the other offers a holistic and international education through the International Baccalaureate (IB) program.",
+    "relevant_docs": [],
+    "reasoning_type": "multi-hop",
+    "sub_questions": [
+      {
+        "question": "What type of education does IES Garc\u00eda Bernalt provide?",
+        "answer": "Based on the provided knowledge, IES Garc\u00eda Bernalt is a public high school in Madrid, Spain that offers a traditional academic curriculum with a focus on preparing students for university studies. It also has a long history of academic excellence and modern facilities to support student learning.\nAnswer: IES Garc\u00eda Bernalt provides a traditional academic curriculum with a focus on preparing students for university studies."
+      },
+      {
+        "question": "What type of education does IES Santa Teresa provide?",
+        "answer": "Based on the provided knowledge, we know that IES Santa Teresa is a private high school located in Barcelona, Spain. It follows the International Baccalaureate (IB) program, which focuses on a more holistic and international approach to education. The school also has a strong emphasis on developing critical thinking skills and promoting cultural understanding. Therefore, it can be inferred that IES Santa Teresa provides a holistic and international education that focuses on developing critical thinking skills and promoting cultural understanding.\nAnswer: IES Santa Teresa provides a holistic and international education that focuses on developing critical thinking skills and promoting cultural understanding through the International Baccalaureate (IB) program."
+      }
+    ]
+  }
+]

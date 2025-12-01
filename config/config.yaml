@@ -1,0 +1,102 @@
+# Vector Database Configuration (now using Neo4j vector search)
+vector_db:
+  type: "neo4j"  # Options: neo4j
+  collection_name: "document_chunks"
+  
+# Graph Database Configuration
+graph_db:
+  type: "neo4j"  # Options: neo4j
+  
+# Neo4j AuraDB configuration
+# Set credentials in .env file or environment variables
+# NEO4J_URI, NEO4J_USER, NEO4J_PASSWORD
+neo4j:
+  uri: "${NEO4J_URI}"  # Your AuraDB URI (starts with neo4j+s://)
+  user: "${NEO4J_USER}"  # Your AuraDB username
+  password: "${NEO4J_PASSWORD}"  # Your AuraDB password
+  database: "neo4j"  # Default database name for AuraDB
+
+# Embedding Configuration
+embedding:
+  model_name: "all-MiniLM-L6-v2"  # Lightweight and fast
+  # model_name: "all-mpnet-base-v2"  # Higher quality, slower
+  batch_size: 32
+  max_length: 512
+
+# NER Configuration
+ner:
+  spacy_model: "en_core_web_lg"
+  entity_types:
+    - "PERSON"
+    - "ORG"
+    - "GPE"
+    - "PRODUCT"
+    - "EVENT"
+    - "WORK_OF_ART"
+    - "LAW"
+    - "DATE"
+  min_confidence: 0.5
+
+# Relation Extraction Configuration
+relation_extraction:
+  enabled: true
+  max_distance: 3  # Maximum token distance between entities
+  relation_types:
+    - "works_for"
+    - "located_in"
+    - "part_of"
+    - "created_by"
+    - "related_to"
+
+# Document Processing Configuration
+document_processing:
+  chunk_size: 512
+  chunk_overlap: 50
+  min_chunk_size: 100
+  
+# Retrieval Configuration
+retrieval:
+  top_k: 5
+  similarity_threshold: 0.5
+  
+# Graph Expansion Configuration
+graph_expansion:
+  enabled: true
+  max_depth: 2
+  max_neighbors: 10
+  neighbor_weight: 0.7
+  decay_factor: 0.5  # Reduce importance with depth
+  
+# Re-ranking Configuration
+reranking:
+  enabled: true
+  method: "cross_encoder"  # Options: cross_encoder, score_fusion
+  cross_encoder_model: "cross-encoder/ms-marco-MiniLM-L-6-v2"
+  max_rerank_candidates: 20
+  
+# LLM Configuration
+llm:
+  provider: "auto"  # Options: auto, gemini, openai, ollama (auto will use gemini if key present)
+  model: "gpt-3.5-turbo"  # Default model if using openai
+  temperature: 0.7
+  max_tokens: 500
+
+# Gemini Configuration (if using Google Gemini)
+gemini:
+  model: "gemini-2.0-flash"  # Options: gemini-2.0-flash-exp, gemini-1.5-pro, gemini-1.5-flash
+  rate_limit_rpm: 10  # Free tier: 10 requests per minute
+  
+# Ollama Configuration (if using Ollama)
+ollama:
+  base_url: "http://localhost:11434"
+  model: "llama2"
+  
+# Evaluation Configuration
+evaluation:
+  metrics:
+    - "accuracy"
+    - "relevance"
+    - "factual_grounding"
+    - "context_quality"
+    - "response_time"
+  benchmark_path: "./data/qa_benchmark.json"
